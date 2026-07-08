@@ -6,8 +6,8 @@ services:
     ports:
       - "8080:8080"
     volumes:
-      - ./config.json:/app/config.json:ro
-      - ./mcp-server.json:/app/mcp-server.json:ro
+      - ./tianniu/config.json:/app/config.json:ro
+      - ./tianniu/mcp-server.json:/app/mcp-server.json:ro
       - tianniu-data:/app/data
     environment:
       - GIN_MODE=release
