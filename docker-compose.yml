@@ -6,7 +6,7 @@ services:
     ports:
       - "8080:8080"
     volumes:
-      - ./tianniu/config.json:/app/config.json:ro
+      - ./tianniu/config.yaml:/app/config.yaml:ro
       - ./tianniu/mcp-server.json:/app/mcp-server.json:ro
       - tianniu-data:/app/data
     environment:
