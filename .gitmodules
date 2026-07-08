@@ -1,0 +1,6 @@
+[submodule "tianniu-frontend"]
+	path = tianniu-frontend
+	url = https://github.com/tianniu-ai/tianniu-frontend
+[submodule "tianniu"]
+	path = tianniu
+	url = https://github.com/tianniu-ai/tianniu
