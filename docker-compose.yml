@@ -9,7 +9,7 @@ services:
       - ./tianniu/config.yaml:/app/config.yaml:ro
       - ./tianniu/mcp-server.json:/app/mcp-server.json:ro
       - ./tianniu/skills:/app/skills:ro
-      - tianniu-data:/app/data
+      - ./tianniu-data:/app/data
     environment:
       - GIN_MODE=release
       - DB_PATH=/app/data/tianniu.db
@@ -42,9 +42,6 @@ services:
       options:
         max-size: "10m"
         max-file: "3"
-
-volumes:
-  tianniu-data:
 
 networks:
   default:
