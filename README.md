@@ -1,5 +1,7 @@
 # TianNiu
 
+[English](README.md) | [中文](README.zh-CN.md)
+
 A lightweight AI chat agent built with Go and React, featuring streaming message processing, tool calls, MCP integration, and multi-threaded conversations.
 
 ## Project Structure
@@ -38,8 +40,8 @@ cp config.example.yaml config.yaml
 docker compose up -d --build
 ```
 
-- Frontend: http://localhost:80
-- Backend API: http://localhost:8080
+- Frontend: http://localhost:3006
+- Backend API: http://localhost:8006
 
 ## License
 

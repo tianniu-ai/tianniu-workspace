@@ -4,7 +4,7 @@ services:
       context: ./tianniu
       dockerfile: Dockerfile
     ports:
-      - "8080:8080"
+      - "8006:8006"
     volumes:
       - ./tianniu/config.yaml:/app/config.yaml:ro
       - ./tianniu/mcp-server.json:/app/mcp-server.json:ro
@@ -17,7 +17,7 @@ services:
       - JWT_SECRET=${JWT_SECRET:-tian-niu-docker-secret-change-in-production}
     restart: unless-stopped
     healthcheck:
-      test: ["CMD", "curl", "-f", "http://localhost:8080/api/health"]
+      test: ["CMD", "curl", "-f", "http://localhost:8006/api/health"]
       interval: 30s
       timeout: 10s
       retries: 3
@@ -33,7 +33,7 @@ services:
       context: ./tianniu-frontend
       dockerfile: Dockerfile
     ports:
-      - "80:80"
+      - "3006:80"
     depends_on:
       - backend
     restart: unless-stopped
